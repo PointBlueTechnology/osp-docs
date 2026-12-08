@@ -66,3 +66,9 @@ The vendor documents almost none of this. Statements marked **[C]** were confirm
 - Review of the shipped OSP configuration, ConfigUpdate and the container scripts. Runtime behaviour was confirmed only through unauthenticated `GET` requests to idm254 and a read-only cluster inventory.
 - **Nothing was changed on the live system**, and no authenticated call was made.
 - Untested on a live system: the SAML enablement procedure, the custom-client example, and key rollover. Validate them in a lab first.
+
+## License
+
+Copyright © 2026 Point Blue Technology.
+
+This documentation is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). You may share and adapt it for any purpose, including commercially, as long as you credit Point Blue Technology, link to the license, and say whether you made changes. The full legal text is in [LICENSE](LICENSE).
